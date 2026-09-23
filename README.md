@@ -1,4 +1,4 @@
-# 🚀 GitOps E-Commerce Deployment using Argo CD & Kubernetes
+# 🚀 GitOps E-Commerce Deployment using Argo CD & Kubernetes (k8s)
 
 A production-style DevOps project demonstrating GitOps workflow using Argo CD with a microservices-based e-commerce application.
 
